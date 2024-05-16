@@ -4,3 +4,7 @@
 ### [Pipenv Commands ](https://github.com/officialmanishkr98/documents/wiki/pipenv)
 ### [python: awsOnOff](https://github.com/officialmanishkr98/awsOnOff)
 ### [zero-ETL integration](https://github.com/officialmanishkr98/zeroETL)
+
+### + python
+      - python1
+      - python2
