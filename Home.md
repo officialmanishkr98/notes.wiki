@@ -7,7 +7,7 @@
 
 <details>
   <summary>python</summary>
-  * python1
-  * python2
+  . python1
+  . python2
 </details>
       
