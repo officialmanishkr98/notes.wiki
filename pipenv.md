@@ -16,4 +16,4 @@
 
 - `pipenv run python main.py`: Executes the Python script `main.py` within the virtual environment managed by pipenv. This ensures that the script runs with the correct dependencies and environment settings specified in the Pipfile.
 
-- `pipenv run pip install -r <(pipenv requirements) --target ./`: Installs the dependencies listed in the project's requirements.txt file into the current directory. This command is useful for scenarios where you need to bundle dependencies with your project, such as deploying it to a server or sharing it with others.
+- `pipenv run pip install -r <(pipenv requirements) --target ./`: Installs the dependencies listed in the project's Pipfile file into the pipenv environment.
