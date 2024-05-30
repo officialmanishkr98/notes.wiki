@@ -17,3 +17,11 @@
 - `pipenv run python main.py`: Executes the Python script `main.py` within the virtual environment managed by pipenv. This ensures that the script runs with the correct dependencies and environment settings specified in the Pipfile.
 
 - `pipenv run pip install -r <(pipenv requirements) --target ./`: Installs the dependencies listed in the project's Pipfile file into the pipenv environment.
+
+### Note on `pipenv lock -r`
+
+It has been observed that the command `pipenv lock -r` may not work as expected in some environments. This issue is documented and discussed in various forums. For more information and potential workarounds, you can refer to the following articles:
+- [pipenv lock -r no longer works #5253](https://github.com/pypa/pipenv/issues/5253)
+- [pipenv requirements sub-command based on Pipfile #6130](https://github.com/pypa/pipenv/issues/6130)
+
+It is recommended to use `pipenv requirements` or other alternatives until this issue is resolved.
